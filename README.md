@@ -1,5 +1,23 @@
 # 💫 About Me:
-I’m currently working on<br>Building data-driven product case studies (PRDs, wireframes, and simple MVPs) for fintech and SaaS workflows to practice end‑to‑end product thinking.<br><br>Strengthening SQL and Python analytics by solving real datasets and turning them into dashboards and product insights.<br><br>I’m looking to collaborate on<br>Early-stage product ideas where I can contribute to user research, feature prioritization, and basic prototypes (web or mobile).<br><br>Data and analytics projects that need clean SQL/Python pipelines, clear documentation, and storytelling for business stakeholders.<br><br>I’m looking for help with<br>Breaking into Associate Product Manager and product analyst roles, especially in B2B/B2C SaaS and AI‑driven products.<br><br>Getting feedback on my product case studies, PRDs, and how to better showcase impact from projects and internships.<br><br>I’m currently learning<br>AI product management, including problem discovery, experimentation, and how to ship AI features responsibly and with clear success metrics.<br><br>Advanced SQL, process mining, and analytics techniques to connect product metrics with real business outcomes.<br><br>Ask me about<br>Product thinking as a student: how to turn simple ideas into structured case studies, roadmaps, and measurable outcomes.<br>​<br><br>Using tech skills (Java/Python/React/SQL) to build portfolio projects that are actually relevant for PM, analytics, and consulting roles.<br>​<br><br>Fun fact<br>Outside of work and projects, enjoy travelling and competitive sports, which helps bring a team-first and resilient mindset to every product or consulting problem.<br>
+~ I’m currently working on building data-driven product case studies (PRDs, wireframes, and simple MVPs) for fintech and SaaS workflows to practice end‑to‑end product thinking.
+Strengthening SQL and Python analytics by solving real datasets and turning them into dashboards and product insights.
+
+~ I’m looking to collaborate on early-stage product ideas where I can contribute to user research, feature prioritization, and basic prototypes (web or mobile).
+Data and analytics projects that need clean SQL/Python pipelines, clear documentation, and storytelling for business stakeholders.
+
+~ I’m looking for help with breaking into Product and Opeartions roles, especially in B2B/B2C SaaS and AI‑driven products.
+Getting feedback on my product case studies, PRDs, and how to better showcase impact from projects and internships.
+
+~ I’m currently learning AI product management, including problem discovery, experimentation, and how to ship AI features responsibly and with clear success metrics.
+Advanced SQL, process mining, and analytics techniques to connect product metrics with real business outcomes.
+
+~ Ask me about Product thinking as a student: how to turn simple ideas into structured case studies, roadmaps, and measurable outcomes.
+​Using tech skills (Java/Python/React/SQL) to build portfolio projects that are actually relevant for PM, analytics, and consulting roles.
+​
+
+~ Fun fact
+Outside of work and projects, enjoy travelling and competitive sports, which helps bring a team-first and resilient mindset to every product or consulting problem.
+
 
 
 ## 🌐 Socials:
